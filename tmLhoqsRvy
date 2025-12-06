@@ -1,0 +1,18 @@
+import random
+
+player_hp = 100
+enemy_hp = 100
+
+while player_hp > 0 and enemy_hp > 0:
+    player_damage = random.randint(5, 15)
+    enemy_damage = random.randint(8, 12)
+
+    player_hp -= enemy_damage
+    enemy_hp -= player_damage
+
+    if player_hp <= 0:
+        print("Player has been defeated! Game over.")
+    elif enemy_hp <= 0:
+        print("Enemy has been defeated! Player wins!")
+    else:
+        print("Player HP: {} Enemy HP: {}".format(player_hp, enemy_hp))
